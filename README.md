@@ -28,10 +28,13 @@ go get github.com/pb-/gotypist
 
 #### Debian
 
-Grab `.deb` from [barnumbirr/gotypist-debian](https://github.com/barnumbirr/gotypist-debian/releases), then
+gotypist is available from the [pkg.haus](https://pkg.haus) APT archive for
+Debian stable, testing and unstable on amd64 and arm64, built from source
+at release tags. Set up the archive per the instructions on
+[pkg.haus](https://pkg.haus), then run:
 
 ```bash
-dpkg -i gotypist_<version>_amd64_<debian_version>.deb
+sudo apt install gotypist
 ```
 
 ## Usage
